@@ -262,17 +262,14 @@ end
 package main
 
 import (
-  "log"
+	"fmt"
 
-  mail_checker "github.com/FGRibreau/mailchecker/v6/platform/go"
+	"github.com/FGRibreau/mailchecker/v6/platform/go"
 )
 
-if !mail_checker.IsValid("myemail@yopmail.com") {
-  log.Fatal("O RLY !");
-}
-
-if !mail_checker.IsValid("myemail.com") {
-  log.Fatal("O RLY !")
+func main() {
+	fmt.Println(mail_checker.IsValid("myemail@yopmail.com"))
+	fmt.Println(mail_checker.IsValid("myemail.com"))
 }
 ```
 
